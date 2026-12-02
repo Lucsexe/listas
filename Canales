@@ -1,5 +1,8 @@
 #EXTM3U
 -------------------
+#EXTINF:-1 tvg-id="" tvg-name="TVCO La Tele de Pico2" tvg-logo="https://www.corpico.com.ar/static/img/logo%20tvco%20solo.png" group-title="Noticias",TVCO La Tele de Pico2
+https://smt-usr-edge01.sensa.com.ar/output/ARR/TVCOh/track_2_500/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="TVCO La Tele de Pico" tvg-logo="https://www.corpico.com.ar/static/img/logo%20tvco%20solo.png" group-title="Noticias",TVCO La Tele de Pico
 https://smt-usr-edge01.sensa.com.ar/output/ARR/TVCOh/track_1_1100/playlist.m3u8
 
